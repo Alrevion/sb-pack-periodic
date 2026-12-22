@@ -1,19 +1,19 @@
 # sb-pack-periodic
 
-Содержит ежедневные, еженедельные и месячные Markdown-шаблоны для группировки событий `event` и подготовки периодических сводок.
+Daily, weekly, and monthly Markdown templates for grouping `event` atoms and preparing periodic summaries.
 
-Пак не планирует заметки по расписанию и не публикует сводки автоматически. Черновики `synthesis` сначала попадают в `staging/` для проверки.
+This pack does not schedule notes or publish summaries automatically. New `synthesis` drafts go to `staging/` for review.
 
-## Что установится
+## What gets installed
 
-- `plugins/distillers/sb-pack-periodic/` — манифест и правила периодической дистилляции;
-- `templates/periodic/daily.md` — заметка за день;
-- `templates/periodic/weekly.md` — сводка за ISO-неделю;
-- `templates/periodic/monthly.md` — сводка за календарный месяц.
+- `plugins/distillers/sb-pack-periodic/` — plugin manifest and periodic distillation rules;
+- `templates/periodic/daily.md` — daily note;
+- `templates/periodic/weekly.md` — ISO-week summary;
+- `templates/periodic/monthly.md` — calendar-month summary.
 
-## Установка
+## Installation
 
-Из официального реестра SBP:
+From the official SBP registry:
 
 ```bash
 sb install alrevion/sb-pack-periodic /path/to/vault
@@ -21,31 +21,31 @@ sb check /path/to/vault
 sb doctor /path/to/vault
 ```
 
-Можно установить локальный каталог вместо реестра:
+You can also install a local directory instead of the registry:
 
 ```bash
 sb install /path/to/sb-pack-periodic /path/to/vault
 ```
 
-Release-архив также поддерживается через `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
+A release archive is also supported through `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
 
-## Как пользоваться
+## Usage
 
-1. Скопируйте `daily.md` для новой ежедневной заметки и заполните события и открытые обязательства.
-2. Для еженедельной или месячной сводки попросите агента собрать `synthesis` по источникам и сохранить черновик в `staging/`.
-3. Проверьте черновик перед переносом в `memory/`; пак не делает это автоматически.
+1. Copy `daily.md` for a new daily note and fill in events and open commitments.
+2. Ask an agent to prepare a weekly or monthly `synthesis` from the sources and save the draft in `staging/`.
+3. Review the draft before moving it to `memory/`; the pack does not do this automatically.
 
-Подробные правила и поля шаблонов: `plugins/**/USAGE.md`.
+Detailed rules and template fields: `plugins/**/USAGE.md`.
 
-## Важно
+## Important
 
-- Daily группирует `event` по ISO-дате и сохраняет ссылки на источники.
-- Weekly готовит сводку за предыдущую ISO-неделю, включая открытые и просроченные обязательства.
-- Monthly готовит сводку за предыдущий календарный месяц по доменам и типам событий.
-- Новые `synthesis` пишите только в `staging/`; не создавайте их как `verified` автоматически.
+- Daily groups `event` atoms by ISO date and preserves source links.
+- Weekly prepares a summary for the previous ISO week, including open and overdue commitments.
+- Monthly prepares a summary for the previous calendar month by domain and event type.
+- Write new `synthesis` drafts only to `staging/`; never create them as `verified` automatically.
 
-## Лицензия
+## License
 
 PolyForm Noncommercial License 1.0.0. Required Notice: Copyright (c) 2026 Alrevion
-(https://alrevion.com). Коммерческая лицензия: `COMMERCIAL-LICENSE.md`
+(https://alrevion.com). Commercial licensing: see `COMMERCIAL-LICENSE.md`
 (`team@alrevion.com`).

@@ -1,9 +1,9 @@
 {
   "name": "sb-pack-periodic",
   "type": "distiller",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "core": ">=0.4 <0.5",
-  "description": "Шаблоны ежедневных, еженедельных и месячных заметок и сводок для event; черновики сводок сначала попадают в staging.",
+  "description": "Daily, weekly, and monthly Markdown templates for event grouping and synthesis drafts staged for review.",
   "executes": false,
   "permissions": {
     "network": false,

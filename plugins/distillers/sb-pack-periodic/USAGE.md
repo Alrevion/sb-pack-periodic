@@ -1,19 +1,19 @@
 # sb-pack-periodic
 
-Содержит ежедневные, еженедельные и месячные Markdown-шаблоны для группировки событий `event` и подготовки периодических сводок.
+Daily, weekly, and monthly Markdown templates for grouping `event` atoms and preparing periodic summaries.
 
-## Правила
+## Rules
 
-- Daily группирует `event` по ISO-дате и сохраняет ссылки на источники.
-- Weekly готовит сводку за предыдущую ISO-неделю, включая открытые и просроченные обязательства.
-- Monthly готовит сводку за предыдущий календарный месяц по доменам и типам событий.
-- Новые `synthesis` пишите только в `staging/`; не создавайте их как `verified` автоматически.
+- Daily groups `event` atoms by ISO date and preserves source links.
+- Weekly prepares a summary for the previous ISO week, including open and overdue commitments.
+- Monthly prepares a summary for the previous calendar month by domain and event type.
+- Write new `synthesis` drafts only to `staging/`; never create them as `verified` automatically.
 
-## Файлы
+## Files
 
-- `plugins/distillers/sb-pack-periodic/` — манифест и правила периодической дистилляции;
-- `templates/periodic/daily.md` — заметка за день;
-- `templates/periodic/weekly.md` — сводка за ISO-неделю;
-- `templates/periodic/monthly.md` — сводка за календарный месяц.
+- `plugins/distillers/sb-pack-periodic/` — plugin manifest and periodic distillation rules;
+- `templates/periodic/daily.md` — daily note;
+- `templates/periodic/weekly.md` — ISO-week summary;
+- `templates/periodic/monthly.md` — calendar-month summary.
 
-Пак декларативный: без исполняемого кода. Шаблоны и правила используются пользователем или агентом; автоматических записей в `memory/` нет.
+This is a declarative pack with no executable code. Users or agents apply the templates and rules; there are no automatic writes to `memory/`.
