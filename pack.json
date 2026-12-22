@@ -1,0 +1,8 @@
+{
+  "pack": "sb-pack-periodic",
+  "version": "0.1.1",
+  "installs": [
+    "plugins/distillers/sb-pack-periodic",
+    "templates/periodic"
+  ]
+}
