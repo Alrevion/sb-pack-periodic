@@ -1,0 +1,22 @@
+{
+  "name": "sb-pack-periodic",
+  "type": "distiller",
+  "version": "0.1.0",
+  "core": ">=0.4 <0.5",
+  "description": "Daily, weekly, and monthly event sharding plus synthesis templates for periodic reviews.",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "failure_policy": "fail-open",
+  "hooks": [
+    "distill"
+  ],
+  "emits": [
+    "synthesis"
+  ]
+}
